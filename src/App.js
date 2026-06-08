@@ -19,8 +19,8 @@ const HERO_TAGS = [
 ];
 
 const HERO_FLOATING = [
-  { icon: "bx bxl-react", label: "React", className: "home__floating-card--1" },
-  { icon: "bx bx-code-curly", label: "Next.js", className: "home__floating-card--2" },
+  { icon: "bx bxl-react", label: "React/Next", className: "home__floating-card--1" },
+  { icon: "bx bx-code-curly", label: "Angular", className: "home__floating-card--2" },
   { icon: "bx bx-code-block", label: "TypeScript", className: "home__floating-card--3" },
   { icon: "bx bx-bot", label: "AI Tools", className: "home__floating-card--4" },
   { icon: "bx bxs-magic-wand", label: "Claude", className: "home__floating-card--5" },
@@ -34,6 +34,7 @@ const SKILLS_GROUPS = [
     icon: "bx bxs-paint-roll",
     items: [
       "React.js",
+      "Angular",
       "Next.js",
       "TypeScript",
       "JavaScript (ES6+)",
@@ -722,7 +723,7 @@ const App = () => {
               </div>
               <div className="home__buttons">
                 <a
-                  href="https://drive.google.com/file/d/1ewlFrHWavlB2SNpC8qg1Jo8Za0wSFeHe/view?usp=sharing"
+                  href="https://drive.google.com/file/d/1ZqsYoOcoYb6rulWxfC6FomcfrgA-kyS_/view?usp=sharing"
                   className="button"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -1274,7 +1275,7 @@ const App = () => {
                 </li>
                 <li>
                   <a
-                    href="https://drive.google.com/file/d/1ewlFrHWavlB2SNpC8qg1Jo8Za0wSFeHe/view?usp=sharing"
+                    href="https://drive.google.com/file/d/1ZqsYoOcoYb6rulWxfC6FomcfrgA-kyS_/view?usp=sharing"
                     className="footer__link"
                     target="_blank"
                     rel="noopener noreferrer"
