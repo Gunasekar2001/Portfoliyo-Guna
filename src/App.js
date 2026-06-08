@@ -264,6 +264,55 @@ const FEATURED_PROJECTS = [
   },
 ];
 
+const PROFESSIONAL_PROJECTS = [
+  {
+    title: "Regenesys Retail — Home-School Learning Platform (0→1)",
+    company: "Digital Regenesys",
+    tech: ["Next.js", "React", "TypeScript", "Strapi", "Node.js"],
+    description:
+      "Built a 0→1 e-learning platform from scratch for home-school course pages (e.g., School of AI), powering pre-enrollment, alumni engagement flows, FlexiPay financing, payment gateway integration, corporate education modules, and an internationalized learning portal. Architected reusable component systems and integrated Strapi headless CMS for scalable, non-technical content management across multiple markets.",
+    icon: "bx bxs-graduation",
+    tag: "0→1 Platform",
+  },
+  {
+    title: "Digital Regenesys Website & Web App Revamp",
+    company: "Digital Regenesys",
+    tech: ["Next.js", "React", "Strapi", "i18n"],
+    description:
+      "Led the end-to-end revamp of the Digital Regenesys website and web application, introducing country-specific internationalization (i18n) via Strapi to deliver localized content across multiple international markets. Improved page speed, SEO performance, and content publishing velocity for the marketing and product teams.",
+    icon: "bx bx-refresh",
+    tag: "Revamp",
+  },
+  {
+    title:
+      "Multi-Brand Tourism Platform — OnePlus Holiday, Success Tours, Global Reach (0→1)",
+    company: "Digital Regenesys",
+    tech: ["Next.js", "React", "Strapi"],
+    description:
+      "Built a 0→1 tourism web and mobile application from scratch for three travel brands, delivering 30+ marketing pages and a content-rich blog system. Designed scalable Next.js architecture with SSR/SSG for SEO performance and integrated Strapi for non-technical content publishing by the marketing team.",
+    icon: "bx bxs-plane-alt",
+    tag: "0→1 Platform",
+  },
+  {
+    title: "LMS & RMS Integration — Student Records and Learning Modes",
+    company: "Digital Regenesys",
+    tech: ["React", "Next.js", "Node.js", "REST APIs"],
+    description:
+      "Worked on Learning Management System (LMS) and Records Management System (RMS) modules to centralize student information, enrollment data, and multi-mode (live, self-paced, hybrid) learning experiences. Ensured seamless data integration across enrollment, learning, and analytics layers.",
+    icon: "bx bxs-book-content",
+    tag: "Integration",
+  },
+  {
+    title: "CaratLane Festival & Product Landing Pages",
+    company: "Mavencart (Internship)",
+    tech: ["React", "JavaScript", "HTML5", "CSS3"],
+    description:
+      "Redesigned seasonal festival and product landing pages for the CaratLane catalog, improving UI consistency and conversion during peak campaign windows. Resolved cross-browser compatibility and accessibility issues across high-traffic pages.",
+    icon: "bx bxs-gift",
+    tag: "Landing Pages",
+  },
+];
+
 const EXPERIENCE = [
   {
     company: "Digital Regenesys",
@@ -1033,6 +1082,40 @@ const App = () => {
                       >
                         <i className="bx bx-link-external"></i> Live Demo
                       </a>
+                    </div>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/*===== PROFESSIONAL PROJECTS =====*/}
+        <section className="projects section" id="professional-projects">
+          <h2 className="section-title">Professional Work</h2>
+          <p className="section-lead">
+            Production projects delivered at organizations across e-learning,
+            tourism, and e-commerce — from 0→1 platforms to large-scale revamps.
+          </p>
+          <div className="projects__container bd-grid">
+            <div className="projects__grid">
+              {PROFESSIONAL_PROJECTS.map((project, index) => (
+                <article className="project-card" key={index}>
+                  <div className="project-card__banner">
+                    <i className={`${project.icon} project-card__icon`}></i>
+                    <span className="project-card__tag">{project.tag}</span>
+                  </div>
+                  <div className="project-card__body">
+                    <h3 className="project-card__title">{project.title}</h3>
+                    <p className="project-card__company">
+                      <i className="bx bxs-buildings"></i>
+                      {project.company}
+                    </p>
+                    <p className="project-card__desc">{project.description}</p>
+                    <div className="project-card__tech">
+                      {project.tech.map((item, i) => (
+                        <span key={i}>{item}</span>
+                      ))}
                     </div>
                   </div>
                 </article>
